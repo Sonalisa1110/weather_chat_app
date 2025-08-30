@@ -1,8 +1,11 @@
-const API_KEY = '81918f419785c1a1082b4373f5b8bdcb';
+// const API_KEY = '81918f419785c1a1082b4373f5b8bdcb';
+const API_KEY = import.meta.env.VITE_API_KEY;
+console.log('API Key:', API_KEY);
 
 const isForecastQuery = (message) => {
   return /\bforecast\b|\bnext\b|\bupcoming\b|\bdays\b|\bweek\b/i.test(message);
 };
+// console.log('API Key:', process.env.REACT_APP_API_KEY);
 
 const isRainQuery = (message) => {
   return /\brain\b|\braining\b/i.test(message);
